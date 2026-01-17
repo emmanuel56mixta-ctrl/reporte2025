@@ -1,0 +1,819 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="es"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Informe de Actividades · Ciclo 25 · Alfabetización Digital SEJ&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color-scheme: light;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>--bg: #f6f7fb;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>--card: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>--ink: #162036;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>--muted: #4e5a70;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>--accent: #2f6df6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>--accent-2: #00bfa6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>--accent-3: #f7b500;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>--line: #e2e7f1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>--shadow: 0 12px 30px rgba(22, 32, 54, 0.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>a {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>position: sticky;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>z-index: 10;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>backdrop-filter: blur(12px);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: rgba(246, 247, 251, 0.9);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-bottom: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 1rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav__brand {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav__links {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav__links a {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 0.4rem 0.7rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transition: all 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav__links a:hover,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.nav__links a.active {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 2rem auto 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 2.5rem 1.5rem 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero__content h1 {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: clamp(2rem, 3vw, 3rem);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 0 0 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero__content p {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero__content strong {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: var(--ink);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero__card {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: radial-gradient(circle at top, #dfe9ff, #ffffff);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>box-shadow: var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.hero__metrics {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.metric {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.metric span {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.intro {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.section {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>max-width: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 2rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.section__title {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.section__title h2 {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 1.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.filters {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.filters button {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 0.4rem 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transition: 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.filters button.active {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-color: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.grid {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: var(--card);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>box-shadow: var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.tag {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 0.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 0.2rem 0.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: rgba(47, 109, 246, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.accordion {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.accordion button {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 1rem 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.accordion__panel {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>max-height: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transition: max-height 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 0 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.accordion__panel p,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.accordion__panel ul {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>margin: 0.8rem 0 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.accordion.open .accordion__panel {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>max-height: 1200px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.timeline {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.timeline__item {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 0.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.kpi-grid {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.kpi {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 0.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.kpi strong {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.pill {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: var(--accent-2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 0.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 0.2rem 0.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.links {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 0.6rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.links a {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 0.6rem 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border: 1px solid var(--line);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transition: 0.2s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.links a:hover {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-color: var(--accent);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transform: translateY(-2px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.stats-bar {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.stats-bar .card {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.progress {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>height: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: #e6ebf5;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.progress span {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: linear-gradient(90deg, var(--accent), var(--accent-2));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>width: 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>transition: width 1s ease;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>.cta {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>background: linear-gradient(120deg, #2f6df6, #8f5cff);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>border-radius: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>footer {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 2rem 1.5rem 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>@media (max-width: 720px) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.nav__links {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;nav class="nav"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="nav__brand"&gt;Ciclo 25 · Alfabetización Digital&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="nav__links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a href="#resumen"&gt;Resumen&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a href="#estrategias"&gt;Líneas estratégicas&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a href="#impacto"&gt;Impacto&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a href="#anexos"&gt;Anexos&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="hero" id="resumen"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hero__content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Informe de Actividades 2025 · Dirección de Alfabetización Digital&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Un panorama integral de las acciones que fortalecieron la cultura digital en la Secretaría</p>
+<p class="p1"><span class="Apple-converted-space">          </span>de Educación Jalisco: formación docente, ciudadanía digital, inteligencia artificial,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>robótica y proyectos de innovación educativa.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="intro"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Introducción&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>La Dirección de Alfabetización Digital, dependiente de la Dirección General de Programas</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Estratégicos de la SEJ, promovió el uso de tecnología para mejorar los procesos</p>
+<p class="p1"><span class="Apple-converted-space">            </span>enseñanza-aprendizaje y fortalecer habilidades digitales. Durante 2025 se alinearon las</p>
+<p class="p1"><span class="Apple-converted-space">            </span>acciones al proyecto educativo estatal con tres líneas principales: alfabetización en</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Google Workspace, ciudadanía digital y uso de inteligencia artificial en educación.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Además, se atendieron solicitudes audiovisuales, se reactivó el canal de YouTube de la</p>
+<p class="p1"><span class="Apple-converted-space">            </span>SEJ y se lanzó el programa “Jalisco Aprende TV” con transmisiones semanales.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="stats-bar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="tag"&gt;Alcance anual&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="counter" data-target="24000"&gt;24,000&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;small&gt;personas capacitadas vía Aula Jalisco Digital&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="tag"&gt;Webinars IA&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="counter" data-target="5000"&gt;5,000&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;small&gt;vistas acumuladas&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="tag"&gt;Emisiones&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span class="counter" data-target="52"&gt;52&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;small&gt;programas Jalisco Aprende TV&lt;/small&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;aside class="hero__card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="pill"&gt;Fecha del informe&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;17 de enero de 2026&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p class="muted"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Elaborado con base en datos públicos, playlists oficiales y el micrositio de Ciudadanía</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Digital Jalisco.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hero__metrics"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="metric"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;2,000&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Personas atendidas al mes en Aula Jalisco Digital.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="metric"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;span&gt;9&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Componentes estratégicos y proyectos transversales.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/aside&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="section" id="estrategias"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="section__title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Líneas estratégicas principales&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="filters" role="tablist" aria-label="Filtrar por línea"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button class="active" data-filter="all"&gt;Todas&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button data-filter="alfabetizacion"&gt;Google Workspace&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button data-filter="ciudadania"&gt;Ciudadanía digital&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button data-filter="ia"&gt;Inteligencia artificial&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button data-filter="robotica"&gt;Robótica&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button data-filter="innovacion"&gt;Innovación&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid" id="cards-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card" data-category="alfabetizacion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="tag"&gt;1 · Google Workspace&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Alfabetización en habilidades digitales&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Formación, actualización y certificación docente en Google Workspace con modalidad</p>
+<p class="p1"><span class="Apple-converted-space">            </span>híbrida y repositorios en YouTube.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Aula Jalisco Digital con atención aproximada de 2,000 personas al mes.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Curso intensivo rumbo a Certificación Google Nivel 1.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Curaduría de recursos digitales en Apprende Jalisco Digital.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="https://www.youtube.com/playlist?list=PL6UhGvZdF4ujFMmbvz50q_KI4zKfINSso" target="_blank" rel="noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Aula Digital Jalisco → Playlist</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="https://www.youtube.com/playlist?list=PL6UhGvZdF4ujmqpTHzPl_9rgpWrGnNthf" target="_blank" rel="noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Curso intensivo y certificación → Playlist</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card" data-category="ciudadania"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="tag"&gt;2 · Ciudadanía digital&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Uso ético y responsable de la tecnología&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Campañas animadas, recursos interactivos y materiales para familias, docentes y</p>
+<p class="p1"><span class="Apple-converted-space">            </span>estudiantes desde el micrositio oficial.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Campaña “El Día Que Casi” sobre navegación segura y uso responsable.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Recursos descargables, juegos y herramientas para crianza digital.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Serie “Jalisco Aprende en Familia” sobre convivencia digital.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="https://ciudadaniadigital.jalisco.gob.mx/" target="_blank" rel="noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Micrositio Ciudadanía Digital Jalisco</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card" data-category="ia"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="tag"&gt;3 · Inteligencia artificial&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Sensibilización y adopción ética en el aula&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Webinars especializados, integración de Gemini y rutas formativas para docentes con</p>
+<p class="p1"><span class="Apple-converted-space">            </span>más de 5,000 vistas acumuladas.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Webinar “IA con NotebookLM” (2,509 vistas).&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Webinar “GPT-5 para docentes” (2,748 vistas).&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Aplicaciones para creación de materiales y evaluación docente.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="links"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="https://www.youtube.com/playlist?list=PL6UhGvZdF4ujU7SIgeH0cybxUgCmMpvfd" target="_blank" rel="noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>IA con Gemini (Preescolar)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;a href="https://www.youtube.com/playlist?list=PL6UhGvZdF4ujRw6V6wPBK4R7RUc6o5Pi-" target="_blank" rel="noreferrer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Capacitaciones de IA → Playlist</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card" data-category="robotica"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="tag"&gt;4 · Robótica y pensamiento computacional&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Reactivación con kits y cursos autogestivos&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Actualización de materiales, entrega de 42 kits LEGO y clases síncronas desde Silicon</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Valley para OctoStudio.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Trayectos mBot, Scratch, Cody Rocky y OctoStudio con material audiovisual.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Primera muestra LEGO Robotix en JAPI y expansión a 20 escuelas más.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Clases síncronas con referentes académicos y autoridades estatales.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card" data-category="innovacion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="tag"&gt;5 · Tecnologías inmersivas&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Realidad virtual para formación docente&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Preparación de espacios inmersivos, capacitaciones y protocolos de uso pedagógico</p>
+<p class="p1"><span class="Apple-converted-space">            </span>para visores.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Capacitaciones introductorias y avanzadas para responsables de visores.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Activación de espacio de realidad virtual con rutas pedagógicas.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card" data-category="innovacion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="tag"&gt;6 · Estrategia CIELO&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Vinculación con escuelas normales&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Rutas de acompañamiento para 11 normales públicas, con foco en habilidades digitales,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>IA y ciudadanía digital.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Evidencia diagnóstica a partir de ejercicios institucionales.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Definición de rutas 2025 y propuesta de escalamiento 2026.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card" data-category="innovacion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="tag"&gt;7 · Jalisco Academy&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Comunidad y plataforma de acompañamiento&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Convergencia de cursos, cápsulas y repositorios para sostener la formación docente</p>
+<p class="p1"><span class="Apple-converted-space">            </span>durante todo el ciclo.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Integración de MOOC, sesiones sincrónicas y repositorios.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Visión de comunidad con seguimiento y continuidad.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card" data-category="innovacion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="tag"&gt;8 · Red DIIA&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Docentes implementadores de IA&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Estrategia de reconocimiento y acompañamiento con niveles de participación para 2026.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Convocatoria con categorías por niveles.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Momentos de socialización y acompañamiento docente.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;article class="card" data-category="innovacion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="tag"&gt;9 · AVANZA-GEN&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Evaluación digital en Chromebook&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Diseño de plataforma para pruebas estandarizadas y recomendaciones con inteligencia</p>
+<p class="p1"><span class="Apple-converted-space">            </span>artificial.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Modelo operativo por cohortes y roles de especialistas.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Piloto inicial en Comprensión Lectora 3.º de secundaria.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/article&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="section"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="section__title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Actividades transversales 2025&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="accordion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button type="button" aria-expanded="false"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Producción audiovisual y webinars</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;+&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="accordion__panel"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Respuesta a solicitudes institucionales con streaming, videos informativos, cápsulas y</p>
+<p class="p1"><span class="Apple-converted-space">            </span>series enfocadas en prevención de riesgos digitales, habilidades socioemocionales y</p>
+<p class="p1"><span class="Apple-converted-space">            </span>adopción de tecnología en el aula.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="accordion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button type="button" aria-expanded="false"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Reactivación del canal SEJ y Jalisco Aprende TV</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;+&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="accordion__panel"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Organización de playlists, identidad visual y emisión semanal de “Jalisco Aprende TV”</p>
+<p class="p1"><span class="Apple-converted-space">            </span>en Jalisco TV (canal 17.1) con episodios disponibles en YouTube.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="accordion"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button type="button" aria-expanded="false"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Portafolio de servicios y métricas</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;+&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="accordion__panel"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>Se recomienda consolidar el portafolio audiovisual con indicadores de producción,</p>
+<p class="p1"><span class="Apple-converted-space">            </span>vistas, horas de reproducción y áreas atendidas, además de un tablero integral por</p>
+<p class="p1"><span class="Apple-converted-space">            </span>línea estratégica.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="section" id="impacto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="section__title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Impacto y sustentación numérica&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="kpi-grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="kpi"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="tag"&gt;Alcance general&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;24,000+&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;Personas capacitadas anualmente vía Aula Jalisco Digital.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="kpi"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="tag"&gt;Vistas clave&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;2,000–3,000&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;Promedio por video destacado en 2025.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="kpi"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="tag"&gt;IA educativa&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;5,257&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;Vistas acumuladas en webinars NotebookLM + GPT-5.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="kpi"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="tag"&gt;Transversalidad&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;9&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;p&gt;Componentes estratégicos con enfoque de inclusión digital.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="grid" style="margin-top: 1.5rem;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Indicadores y trazabilidad&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Sesiones, asistentes, horas de formación y regiones atendidas.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Perfiles atendidos: docentes, directivos, ATP y personal de apoyo.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Plan de instrumentación analítica para sitio y YouTube.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h3&gt;Riesgos y mitigación&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Brecha digital mitigada con modalidad híbrida y repositorios.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Resistencia al cambio atendida con acompañamiento continuo.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;Conectividad atendida con formatos escalables y grabaciones.&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="section__title" style="margin-top: 2rem;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Hitos 2025&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="timeline"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="timeline__item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="pill"&gt;Mayo 2025&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Inauguración Aula Jalisco Digital&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;Espacio equipado para capacitaciones y certificaciones docentes.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="timeline__item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="pill"&gt;Septiembre 2025&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Webinar “IA con NotebookLM”&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;2,509 vistas y adopción de herramientas de apoyo docente.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="timeline__item"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="pill"&gt;Octubre 2025&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Webinar “GPT-5 para docentes”&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span&gt;2,748 vistas y enfoque en organización pedagógica.&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="section" id="anexos"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cta"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Anexos sugeridos&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Catálogo de productos y servicios, tabla anual de capacitaciones, fichas de casos de uso</p>
+<p class="p1"><span class="Apple-converted-space">          </span>en aula y mapa de rutas formativas por nivel para Google Workspace, ciudadanía digital,</p>
+<p class="p1"><span class="Apple-converted-space">          </span>inteligencia artificial, robótica y tecnologías inmersivas.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Informe elaborado por la Dirección de Alfabetización Digital · Secretaría de Educación</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Jalisco · 2026</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const counters = document.querySelectorAll(".counter");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const progressBars = document.querySelectorAll(".progress span");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const animateCounters = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>counters.forEach((counter) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const target = Number(counter.dataset.target);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>let current = 0;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const increment = Math.max(1, Math.round(target / 120));</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const update = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>current += increment;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (current &gt;= target) {</p>
+<p class="p1"><span class="Apple-converted-space">              </span>counter.textContent = target.toLocaleString("es-MX");</p>
+<p class="p1"><span class="Apple-converted-space">              </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>counter.textContent = current.toLocaleString("es-MX");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>requestAnimationFrame(update);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>};</p>
+<p class="p1"><span class="Apple-converted-space">          </span>update();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const animateProgress = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>progressBars.forEach((bar) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>bar.style.width = `${bar.dataset.progress}%`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const filters = document.querySelectorAll(".filters button");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const cards = document.querySelectorAll("#cards-grid .card");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>filters.forEach((button) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>filters.forEach((btn) =&gt; btn.classList.remove("active"));</p>
+<p class="p1"><span class="Apple-converted-space">          </span>button.classList.add("active");</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const filter = button.dataset.filter;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>cards.forEach((card) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const show = filter === "all" || card.dataset.category === filter;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>card.style.display = show ? "grid" : "none";</p>
+<p class="p1"><span class="Apple-converted-space">          </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.querySelectorAll(".accordion").forEach((accordion) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const button = accordion.querySelector("button");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button.addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>const isOpen = accordion.classList.contains("open");</p>
+<p class="p1"><span class="Apple-converted-space">          </span>document.querySelectorAll(".accordion").forEach((item) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>item.classList.remove("open");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>item.querySelector("button").setAttribute("aria-expanded", "false");</p>
+<p class="p1"><span class="Apple-converted-space">          </span>});</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (!isOpen) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>accordion.classList.add("open");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>button.setAttribute("aria-expanded", "true");</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const observer = new IntersectionObserver(</p>
+<p class="p1"><span class="Apple-converted-space">        </span>(entries, obs) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>entries.forEach((entry) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (entry.isIntersecting) {</p>
+<p class="p1"><span class="Apple-converted-space">              </span>animateCounters();</p>
+<p class="p1"><span class="Apple-converted-space">              </span>animateProgress();</p>
+<p class="p1"><span class="Apple-converted-space">              </span>obs.disconnect();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">          </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>},</p>
+<p class="p1"><span class="Apple-converted-space">        </span>{ threshold: 0.4 }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>observer.observe(document.querySelector("#resumen"));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const navLinks = document.querySelectorAll(".nav__links a");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const sections = [...navLinks].map((link) =&gt; document.querySelector(link.getAttribute("href")));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const highlightNav = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const scrollPosition = window.scrollY + 140;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sections.forEach((section, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>if (section &amp;&amp; scrollPosition &gt;= section.offsetTop &amp;&amp; scrollPosition &lt; section.offsetTop + section.offsetHeight) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>navLinks.forEach((link) =&gt; link.classList.remove("active"));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>navLinks[index].classList.add("active");</p>
+<p class="p1"><span class="Apple-converted-space">          </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>window.addEventListener("scroll", highlightNav);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>highlightNav();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
